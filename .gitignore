@@ -30,6 +30,7 @@ lovable.config.ts
 .cursor/
 .idea/
 .vscode/
+.agent/
 
 # OS
 Thumbs.db
